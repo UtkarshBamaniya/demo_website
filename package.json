@@ -19,6 +19,6 @@
         "vite": "^7.0.4"
     },
     "dependencies": {
-        "tabler-ui": "^0.0.32"
+        "tabler": "^1.0.0"
     }
 }
